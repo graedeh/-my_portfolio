@@ -261,22 +261,21 @@ header {
 .profile-photo-placeholder {
     width: 230px;
     height: 230px;
-    border: 2px dashed rgba(0, 229, 160, 0.6);
+    border: 2px solid rgba(0, 229, 160, 0.6);
     border-radius: 50%;
-    background: radial-gradient(
-        circle,
-        rgba(0, 229, 160, 0.13),
-        rgba(8, 13, 24, 0.9)
-    );
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 10px;
-    box-shadow: 0 0 45px rgba(0, 229, 160, 0.1);
+    overflow: hidden;
+    padding: 0;
+    box-shadow: 0 0 45px rgba(0, 229, 160, 0.2);
     animation: float 4s ease-in-out infinite;
-    text-align: center;
-    padding: 20px;
+}
+
+.profile-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 50%;
+    display: block;
 }
 
 .photo-initials {
